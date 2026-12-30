@@ -185,7 +185,6 @@ async function fetchDataViaGraphQL(todayStr) {
             after: $cursor
             ownerAffiliations: OWNER
             isFork: false
-            privacy: PUBLIC
           ) {
             pageInfo { hasNextPage endCursor }
             nodes {
