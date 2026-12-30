@@ -430,10 +430,15 @@ function updateTotalContribSvg(stats, createdYmd) {
   const totalFormatted = stats.totalContributions.toLocaleString("en-US");
   const dateRange = `${formatShortDate(createdYmd)} - Present`;
 
-  const svg = `<svg width="326" height="316" viewBox="0 0 326 316" xmlns="http://www.w3.org/2000/svg">
+  const svg = `<svg width="337" height="316" viewBox="0 0 337 316" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="windowClip">
       <rect x="0" y="0" width="326" height="316" rx="10" />
+    </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;175;186;197;208;219;230;241;290" dur="0.55s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
     </clipPath>
   </defs>
 
@@ -457,23 +462,35 @@ function updateTotalContribSvg(stats, createdYmd) {
   <!-- Window Title -->
   <text x="163" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
-    <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>contributions</tspan>
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
+    <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>contribs</tspan>
   </text>
 
-  <!-- Hero Total Contributions -->
-  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle">${escapeXml(totalFormatted)}</text>
-  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle">Total Contributions</text>
+  <!-- Hero Total Contributions (line-by-line) -->
+  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.8s" fill="freeze" />
+    ${escapeXml(totalFormatted)}
+  </text>
+  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.95s" fill="freeze" />
+    Total Contributions
+  </text>
 
   <!-- Divider -->
-  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" />
+  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.1s" fill="freeze" />
+  </line>
 
   <!-- Date Range -->
-  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle">${escapeXml(dateRange)}</text>
+  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.25s" fill="freeze" />
+    ${escapeXml(dateRange)}
+  </text>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.45s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
 </svg>
@@ -485,13 +502,19 @@ function updateCurrentStreakSvg(stats, todayStr) {
   const filePath = path.join(ASSETS_DIR, "stack.svg");
   const todayLabel = formatShortDate(todayStr);
 
-  const svg = `<svg width="326" height="316" viewBox="0 0 326 316" xmlns="http://www.w3.org/2000/svg">
+  const svg = `<svg width="336" height="316" viewBox="0 0 336 316" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="windowClip">
       <rect x="0" y="0" width="326" height="316" rx="10" />
     </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;175;186;197;208;219;230;241;252;263;274;320" dur="0.65s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
   </defs>
 
+  <g transform="translate(5, 0)">
   <!-- Window Body -->
   <rect x="0" y="0" width="326" height="316" rx="10" fill="#1E1E1E" />
 
@@ -512,25 +535,38 @@ function updateCurrentStreakSvg(stats, todayStr) {
   <!-- Window Title -->
   <text x="163" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
     <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>streak --now</tspan>
   </text>
 
-  <!-- Hero Current Streak -->
-  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle">${stats.currentStreak}</text>
-  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle">Current Streak</text>
+  <!-- Hero Current Streak (line-by-line) -->
+  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.9s" fill="freeze" />
+    ${stats.currentStreak}
+  </text>
+  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.05s" fill="freeze" />
+    Current Streak
+  </text>
 
   <!-- Divider -->
-  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" />
+  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.2s" fill="freeze" />
+  </line>
 
   <!-- Current Date -->
-  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle">${escapeXml(todayLabel)}</text>
+  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.35s" fill="freeze" />
+    ${escapeXml(todayLabel)}
+  </text>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.55s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
+  </g>
 </svg>
 `;
   fs.writeFileSync(filePath, svg, "utf8");
@@ -543,13 +579,19 @@ function updateLongestStreakSvg(stats) {
       ? `${formatShortDate(stats.longestStart)} - ${formatShortDate(stats.longestEnd)}`
       : "No Streak";
 
-  const svg = `<svg width="326" height="316" viewBox="0 0 326 316" xmlns="http://www.w3.org/2000/svg">
+  const svg = `<svg width="337" height="316" viewBox="0 0 337 316" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="windowClip">
       <rect x="0" y="0" width="326" height="316" rx="10" />
     </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;175;186;197;208;219;230;241;252;263;274;320" dur="0.65s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
   </defs>
 
+  <g transform="translate(11, 0)">
   <!-- Window Body -->
   <rect x="0" y="0" width="326" height="316" rx="10" fill="#1E1E1E" />
 
@@ -570,25 +612,38 @@ function updateLongestStreakSvg(stats) {
   <!-- Window Title -->
   <text x="163" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
     <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>streak --max</tspan>
   </text>
 
-  <!-- Hero Longest Streak -->
-  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle">${stats.longest}</text>
-  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle">Longest Streak</text>
+  <!-- Hero Longest Streak (line-by-line) -->
+  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.9s" fill="freeze" />
+    ${stats.longest}
+  </text>
+  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.05s" fill="freeze" />
+    Longest Streak
+  </text>
 
   <!-- Divider -->
-  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" />
+  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.2s" fill="freeze" />
+  </line>
 
   <!-- Date Range -->
-  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle">${escapeXml(rangeLabel)}</text>
+  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.35s" fill="freeze" />
+    ${escapeXml(rangeLabel)}
+  </text>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.55s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
+  </g>
 </svg>
 `;
   fs.writeFileSync(filePath, svg, "utf8");
@@ -627,10 +682,14 @@ function updateLanguagesSvg(languages) {
       .map((lang, i) => {
         const y = rowYs[i];
         const pct = ((lang.bytes / totalBytes) * 100).toFixed(2);
+        const begin = (1.25 + i * 0.14).toFixed(2);
         return [
-          `    <rect x="${rectX}" y="${y}" width="12" height="12" fill="${lang.color}" />`,
-          `    <text x="${labelX}" y="${y + 12}" fill="#F5F5F7">${escapeXml(lang.name)}</text>`,
-          `    <text x="${pctX}" y="${y + 12}" fill="#8E8E93" text-anchor="end">${pct}%</text>`,
+          `    <g opacity="0">`,
+          `      <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="${begin}s" fill="freeze" />`,
+          `      <rect x="${rectX}" y="${y}" width="12" height="12" fill="${lang.color}" />`,
+          `      <text x="${labelX}" y="${y + 12}" fill="#F5F5F7">${escapeXml(lang.name)}</text>`,
+          `      <text x="${pctX}" y="${y + 12}" fill="#8E8E93" text-anchor="end">${pct}%</text>`,
+          `    </g>`,
         ].join("\n");
       })
       .join("\n\n");
@@ -640,8 +699,18 @@ function updateLanguagesSvg(languages) {
     <clipPath id="windowClip">
       <rect x="0" y="0" width="1010" height="316" rx="10" />
     </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;175;186;197;208;219;230;241;252;263;274;285;296;307;318;380" dur="0.75s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
     <clipPath id="barClip">
       <rect x="24" y="104" width="962" height="18" rx="0" />
+    </clipPath>
+    <clipPath id="barReveal">
+      <rect x="24" y="104" width="0" height="18">
+        <animate attributeName="width" from="0" to="962" dur="0.35s" begin="0.95s" fill="freeze" />
+      </rect>
     </clipPath>
   </defs>
 
@@ -665,14 +734,16 @@ function updateLanguagesSvg(languages) {
   <!-- Window Title -->
   <text x="505" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
     <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>languages --top</tspan>
   </text>
 
   <!-- Stacked Language Bar -->
-  <g clip-path="url(#barClip)" shape-rendering="crispEdges">
+  <g clip-path="url(#barReveal)">
+    <g clip-path="url(#barClip)" shape-rendering="crispEdges">
 ${barSegments.join("\n")}
+    </g>
   </g>
 
   <!-- Legend Column 1 -->
@@ -686,7 +757,8 @@ ${renderCol(col2, 532, 556, 986)}
   </g>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.9s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
 </svg>
@@ -736,6 +808,16 @@ function updateContributionsSvg(lastYearWeeks, lastYearTotal) {
     <clipPath id="windowClip">
       <rect x="0" y="0" width="1010" height="330" rx="10" />
     </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;175;186;197;208;219;230;241;252;263;274;285;296;307;318;329;340;351;362;373;384;395;406;417;460" dur="0.9s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
+    <clipPath id="gridReveal">
+      <rect x="20" y="122" width="974" height="0">
+        <animate attributeName="height" values="0;22;39;56;73;90;107;130" dur="0.65s" begin="1.25s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
   </defs>
 
   <!-- Window Body -->
@@ -758,35 +840,41 @@ function updateContributionsSvg(lastYearWeeks, lastYearTotal) {
   <!-- Window Title -->
   <text x="505" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
     <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>contributions --last-year</tspan>
   </text>
 
   <!-- Summary right-aligned -->
-  <text x="986" y="82" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="14" text-anchor="end">
+  <text x="986" y="82" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="14" text-anchor="end" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.1s" fill="freeze" />
     <tspan fill="#FEDC00" font-weight="bold">${escapeXml(totalFormatted)}</tspan><tspan> contributions</tspan>
   </text>
 
   <!-- Month Labels -->
-  <g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.1s" fill="freeze" />
 ${monthLabels.join("\n")}
   </g>
 
-  <!-- Day Labels -->
-  <g fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13">
-    <text x="24" y="${gridY + 1 * step + 11}">Mon</text>
-    <text x="24" y="${gridY + 3 * step + 11}">Wed</text>
-    <text x="24" y="${gridY + 5 * step + 11}">Fri</text>
-  </g>
+  <!-- Contribution Rows (Sun -> Sat line-by-line) -->
+  <g clip-path="url(#gridReveal)">
+    <!-- Day Labels -->
+    <g fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13">
+      <text x="24" y="${gridY + 1 * step + 11}">Mon</text>
+      <text x="24" y="${gridY + 3 * step + 11}">Wed</text>
+      <text x="24" y="${gridY + 5 * step + 11}">Fri</text>
+    </g>
 
-  <!-- Contribution Cells -->
-  <g shape-rendering="crispEdges">
+    <!-- Contribution Cells -->
+    <g shape-rendering="crispEdges">
 ${rects.join("\n")}
+    </g>
   </g>
 
   <!-- Legend -->
-  <g font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13">
+  <g font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.95s" fill="freeze" />
     <text x="856" y="274" fill="#8E8E93" text-anchor="end">Less</text>
     <rect x="864" y="263" width="13" height="13" fill="#2A2A2D" />
     <rect x="881" y="263" width="13" height="13" fill="#5C5100" />
@@ -797,7 +885,8 @@ ${rects.join("\n")}
   </g>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="300" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="300" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="2.1s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
 </svg>

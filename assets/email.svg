@@ -1,7 +1,12 @@
-<svg width="326" height="316" viewBox="0 0 326 316" xmlns="http://www.w3.org/2000/svg">
+<svg width="337" height="316" viewBox="0 0 337 316" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="windowClip">
       <rect x="0" y="0" width="326" height="316" rx="10" />
+    </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;176;188;200;212;260" dur="0.45s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
     </clipPath>
   </defs>
 
@@ -25,21 +30,26 @@
   <!-- Window Title -->
   <text x="163" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
     <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>email</tspan>
   </text>
 
-  <!-- Gmail Icon (clean vector) -->
-  <g transform="translate(121, 126)">
+  <!-- Gmail Icon (line 1) -->
+  <g transform="translate(121, 126)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.7s" fill="freeze" />
     <path d="M5.5,63 H19.2 V31.5 L42,48.6 L64.8,31.5 V63 H78.5 V10.5 C78.5,2.7 69.6,-1.7 63.3,3 L42,19 L20.7,3 C14.4,-1.7 5.5,2.7 5.5,10.5 V63 Z" fill="#FEDC00" />
   </g>
 
-  <!-- Click Here Text -->
-  <text x="163" y="236" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="bold" text-anchor="middle"><tspan fill="#F5F5F7">[ </tspan><tspan fill="#8E8E93">Click Here</tspan><tspan fill="#F5F5F7"> ]</tspan></text>
+  <!-- Click Here Text (line 2) -->
+  <text x="163" y="236" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="bold" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.9s" fill="freeze" />
+    <tspan fill="#F5F5F7">[ </tspan><tspan fill="#8E8E93">Click Here</tspan><tspan fill="#F5F5F7"> ]</tspan>
+  </text>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.1s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
 </svg>

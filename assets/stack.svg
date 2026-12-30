@@ -1,10 +1,16 @@
-<svg width="326" height="316" viewBox="0 0 326 316" xmlns="http://www.w3.org/2000/svg">
+<svg width="336" height="316" viewBox="0 0 336 316" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="windowClip">
       <rect x="0" y="0" width="326" height="316" rx="10" />
     </clipPath>
+    <clipPath id="cmdClip">
+      <rect x="0" y="60" width="164" height="32">
+        <animate attributeName="width" values="164;175;186;197;208;219;230;241;252;263;274;320" dur="0.65s" begin="0.15s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
   </defs>
 
+  <g transform="translate(5, 0)">
   <!-- Window Body -->
   <rect x="0" y="0" width="326" height="316" rx="10" fill="#1E1E1E" />
 
@@ -25,23 +31,36 @@
   <!-- Window Title -->
   <text x="163" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
 
-  <!-- Prompt Top -->
-  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <!-- Prompt Top (typing command) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#cmdClip)">
     <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>streak --now</tspan>
   </text>
 
-  <!-- Hero Current Streak -->
-  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle">1</text>
-  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle">Current Streak</text>
+  <!-- Hero Current Streak (line-by-line) -->
+  <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.9s" fill="freeze" />
+    0
+  </text>
+  <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.05s" fill="freeze" />
+    Current Streak
+  </text>
 
   <!-- Divider -->
-  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" />
+  <line x1="28" y1="212" x2="298" y2="212" stroke="#3A3A3C" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.2s" fill="freeze" />
+  </line>
 
   <!-- Current Date -->
-  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle">Dec 30, 2026</text>
+  <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.35s" fill="freeze" />
+    Dec 30, 2026
+  </text>
 
   <!-- Prompt Bottom -->
-  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.55s" fill="freeze" />
     <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
   </text>
+  </g>
 </svg>
