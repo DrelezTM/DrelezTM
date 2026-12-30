@@ -54,7 +54,7 @@
   <!-- Current Date -->
   <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.35s" fill="freeze" />
-    Dec 30, 2026
+    Dec 31, 2026
   </text>
 
   <!-- Prompt Bottom -->
