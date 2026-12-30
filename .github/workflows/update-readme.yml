@@ -1,0 +1,43 @@
+name: Update Profile SVGs
+
+on:
+  schedule:
+    # Runs twice daily at 00:00 & 12:00 WIB (17:00 & 05:00 UTC)
+    - cron: "0 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Regenerate profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: DrelezTM
+        run: node scripts/update.mjs
+
+      - name: Commit and push if changed
+        env:
+          GIT_USER_NAME: ${{ secrets.GIT_USER_NAME }}
+          GIT_USER_EMAIL: ${{ secrets.GIT_USER_EMAIL }}
+        run: |
+          if [ -n "$(git status --porcelain assets/)" ]; then
+            git config user.name "${GIT_USER_NAME}"
+            git config user.email "${GIT_USER_EMAIL}"
+            git add assets/
+            git commit -m "chore: update profile stats SVGs"
+            git push
+          else
+            echo "No changes to commit."
+          fi

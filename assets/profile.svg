@@ -1,0 +1,94 @@
+<svg width="1010" height="520" viewBox="0 0 1010 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="windowClip">
+      <rect x="0" y="0" width="1010" height="520" rx="10" />
+    </clipPath>
+  </defs>
+
+  <!-- Window Body -->
+  <rect x="0" y="0" width="1010" height="520" rx="10" fill="#1E1E1E" />
+
+  <!-- Clipped Title Bar & Divider -->
+  <g clip-path="url(#windowClip)">
+    <rect x="0" y="0" width="1010" height="44" fill="#FFFFFF" />
+    <line x1="0" y1="44" x2="1010" y2="44" stroke="#D1D1D6" stroke-width="1" />
+  </g>
+
+  <!-- Hairline Window Border -->
+  <rect x="0.5" y="0.5" width="1009" height="519" rx="9.5" fill="none" stroke="#4A4A4D" stroke-width="1" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="24" cy="22" r="7" fill="#FF5F57" stroke="#E0443E" stroke-width="0.5" />
+  <circle cx="46" cy="22" r="7" fill="#FEBC2E" stroke="#D89E24" stroke-width="0.5" />
+  <circle cx="68" cy="22" r="7" fill="#28C840" stroke="#1AAB29" stroke-width="0.5" />
+
+  <!-- Window Title -->
+  <text x="505" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
+
+  <!-- Prompt Top -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+    <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>whoami</tspan>
+  </text>
+
+  <!-- ASCII Logo -->
+  <text x="24" y="124" fill="#1E1E1E" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" letter-spacing="1.2px">
+    <tspan x="24" dy="0" xml:space="preserve">==============================</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==========<tspan fill="#FEDC00">*@@@@@@@@*</tspan>==========</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">=======<tspan fill="#FEDC00">@@@@@@@@@@@@@@@@</tspan>=======</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">=====<tspan fill="#FEDC00">@@@@@@@@@@@@@@@@@@@@</tspan>=====</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">===<tspan fill="#FEDC00">+@@@@@+</tspan>===<tspan fill="#FEDC00">#</tspan>==<tspan fill="#FEDC00">+@@@@@@@@@+</tspan>===</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#FEDC00">+@@@@@@+</tspan>===<tspan fill="#FEDC00">#</tspan>======<tspan fill="#FEDC00">@@@@@@@+</tspan>==</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#FEDC00">*@@@@@@@+</tspan>==<tspan fill="#FEDC00">#@@@@</tspan>===<tspan fill="#FEDC00">@@@@@@#</tspan>==</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#FEDC00">@@@@@@@@+</tspan>==<tspan fill="#FEDC00">#@@@@</tspan>===<tspan fill="#FEDC00">@@@@@@@</tspan>==</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#FEDC00">*@@@@@@@+</tspan>==<tspan fill="#FEDC00">#@@@@</tspan>===<tspan fill="#FEDC00">@@@@@@#</tspan>==</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#FEDC00">+@@@@@@+</tspan>===<tspan fill="#FEDC00">#</tspan>======<tspan fill="#FEDC00">@@@@@@@+</tspan>==</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">===<tspan fill="#FEDC00">+@@@@@+</tspan>===<tspan fill="#FEDC00">#</tspan>==<tspan fill="#FEDC00">+@@@@@@@@@+</tspan>===</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">=====<tspan fill="#FEDC00">@@@@@@@@@@@@@@@@@@@@</tspan>=====</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">=======<tspan fill="#FEDC00">@@@@@@@@@@@@@@@@</tspan>=======</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==========<tspan fill="#FEDC00">*@@@@@@@@*</tspan>==========</tspan>
+    <tspan x="24" dy="21" xml:space="preserve">==============================</tspan>
+  </text>
+
+  <!-- Profile Info -->
+  <text x="396" y="124" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+    <tspan x="396" dy="0" font-weight="bold" fill="#FFFFFF">dreleztm@github.com</tspan>
+    <tspan x="396" dy="22" fill="#6E6E73">-------------------</tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Subject</tspan><tspan fill="#F5F5F7">: Yazid Yusuf</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Handle</tspan><tspan fill="#F5F5F7">: @DrelezTM</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Repositories</tspan><tspan fill="#F5F5F7">: 20</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Stars</tspan><tspan fill="#F5F5F7">: 168</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Followers</tspan><tspan fill="#F5F5F7">: 35</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Following</tspan><tspan fill="#F5F5F7">: 22</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Location</tspan><tspan fill="#F5F5F7">: Bekasi, West Java, Indonesia</tspan></tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Registered</tspan><tspan fill="#F5F5F7">: October 11, 2020</tspan></tspan>
+    <tspan x="396" dy="22" fill="#6E6E73">-------------------</tspan>
+    <tspan x="396" dy="22"><tspan fill="#FEDC00" font-weight="600">Website</tspan><tspan fill="#F5F5F7">: https://www.yazidyusuf.my.id/</tspan></tspan>
+  </text>
+
+  <!-- Terminal Color Palette (seamless rects) -->
+  <g shape-rendering="crispEdges">
+    <!-- Standard ANSI row -->
+    <rect x="396" y="388" width="48" height="22" fill="#2E2E2E" />
+    <rect x="444" y="388" width="48" height="22" fill="#CA371B" />
+    <rect x="492" y="388" width="48" height="22" fill="#60C427" />
+    <rect x="540" y="388" width="48" height="22" fill="#C7C52F" />
+    <rect x="588" y="388" width="48" height="22" fill="#1F52C8" />
+    <rect x="636" y="388" width="48" height="22" fill="#CC61C8" />
+    <rect x="684" y="388" width="48" height="22" fill="#48C5C8" />
+    <rect x="732" y="388" width="48" height="22" fill="#C7C7C7" />
+    <!-- Bright ANSI row -->
+    <rect x="396" y="410" width="48" height="22" fill="#686868" />
+    <rect x="444" y="410" width="48" height="22" fill="#F46C66" />
+    <rect x="492" y="410" width="48" height="22" fill="#71EA67" />
+    <rect x="540" y="410" width="48" height="22" fill="#FDF066" />
+    <rect x="588" y="410" width="48" height="22" fill="#696FFA" />
+    <rect x="636" y="410" width="48" height="22" fill="#EB79FC" />
+    <rect x="684" y="410" width="48" height="22" fill="#5DF8FD" />
+    <rect x="732" y="410" width="48" height="22" fill="#FFFFFF" />
+  </g>
+
+  <!-- Prompt Bottom with Blinking Cursor -->
+  <text x="24" y="490" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+    <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
+  </text>
+</svg>

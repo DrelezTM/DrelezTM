@@ -1,0 +1,91 @@
+<svg width="1010" height="316" viewBox="0 0 1010 316" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="windowClip">
+      <rect x="0" y="0" width="1010" height="316" rx="10" />
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="24" y="104" width="962" height="18" rx="0" />
+    </clipPath>
+  </defs>
+
+  <!-- Window Body -->
+  <rect x="0" y="0" width="1010" height="316" rx="10" fill="#1E1E1E" />
+
+  <!-- Clipped Title Bar & Divider -->
+  <g clip-path="url(#windowClip)">
+    <rect x="0" y="0" width="1010" height="44" fill="#FFFFFF" />
+    <line x1="0" y1="44" x2="1010" y2="44" stroke="#D1D1D6" stroke-width="1" />
+  </g>
+
+  <!-- Hairline Window Border -->
+  <rect x="0.5" y="0.5" width="1009" height="315" rx="9.5" fill="none" stroke="#4A4A4D" stroke-width="1" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="24" cy="22" r="7" fill="#FF5F57" stroke="#E0443E" stroke-width="0.5" />
+  <circle cx="46" cy="22" r="7" fill="#FEBC2E" stroke="#D89E24" stroke-width="0.5" />
+  <circle cx="68" cy="22" r="7" fill="#28C840" stroke="#1AAB29" stroke-width="0.5" />
+
+  <!-- Window Title -->
+  <text x="505" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">dreleztm@github.com</text>
+
+  <!-- Prompt Top -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+    <tspan font-weight="bold">dreleztm ~ % </tspan><tspan>languages --top</tspan>
+  </text>
+
+  <!-- Stacked Language Bar -->
+  <g clip-path="url(#barClip)" shape-rendering="crispEdges">
+    <rect x="24.0" y="104" width="337.6" height="18" fill="#F1E05A" />
+    <rect x="361.6" y="104" width="191.8" height="18" fill="#4F5D95" />
+    <rect x="553.4" y="104" width="127.6" height="18" fill="#E34C26" />
+    <rect x="681.0" y="104" width="88.2" height="18" fill="#F7523F" />
+    <rect x="769.2" y="104" width="80.5" height="18" fill="#3178C6" />
+    <rect x="849.7" y="104" width="57.5" height="18" fill="#A91E50" />
+    <rect x="907.2" y="104" width="42.5" height="18" fill="#7C5CBF" />
+    <rect x="949.7" y="104" width="29.5" height="18" fill="#B07219" />
+    <rect x="979.2" y="104" width="6.8" height="18" fill="#6E6E73" />
+  </g>
+
+  <!-- Legend Column 1 -->
+  <g font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="17">
+    <rect x="24" y="144" width="12" height="12" fill="#F1E05A" />
+    <text x="48" y="156" fill="#F5F5F7">JavaScript</text>
+    <text x="478" y="156" fill="#8E8E93" text-anchor="end">35.10%</text>
+
+    <rect x="24" y="174" width="12" height="12" fill="#4F5D95" />
+    <text x="48" y="186" fill="#F5F5F7">PHP</text>
+    <text x="478" y="186" fill="#8E8E93" text-anchor="end">19.94%</text>
+
+    <rect x="24" y="204" width="12" height="12" fill="#E34C26" />
+    <text x="48" y="216" fill="#F5F5F7">HTML</text>
+    <text x="478" y="216" fill="#8E8E93" text-anchor="end">13.26%</text>
+
+    <rect x="24" y="234" width="12" height="12" fill="#F7523F" />
+    <text x="48" y="246" fill="#F5F5F7">Blade</text>
+    <text x="478" y="246" fill="#8E8E93" text-anchor="end">9.17%</text>
+  </g>
+
+  <!-- Legend Column 2 -->
+  <g font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="17">
+    <rect x="532" y="144" width="12" height="12" fill="#3178C6" />
+    <text x="556" y="156" fill="#F5F5F7">TypeScript</text>
+    <text x="986" y="156" fill="#8E8E93" text-anchor="end">8.36%</text>
+
+    <rect x="532" y="174" width="12" height="12" fill="#A91E50" />
+    <text x="556" y="186" fill="#F5F5F7">EJS</text>
+    <text x="986" y="186" fill="#8E8E93" text-anchor="end">5.98%</text>
+
+    <rect x="532" y="204" width="12" height="12" fill="#7C5CBF" />
+    <text x="556" y="216" fill="#F5F5F7">CSS</text>
+    <text x="986" y="216" fill="#8E8E93" text-anchor="end">4.41%</text>
+
+    <rect x="532" y="234" width="12" height="12" fill="#B07219" />
+    <text x="556" y="246" fill="#F5F5F7">Java</text>
+    <text x="986" y="246" fill="#8E8E93" text-anchor="end">3.07%</text>
+  </g>
+
+  <!-- Prompt Bottom -->
+  <text x="24" y="286" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+    <tspan font-weight="bold">dreleztm ~ %</tspan><tspan fill="#FEDC00" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
+  </text>
+</svg>
