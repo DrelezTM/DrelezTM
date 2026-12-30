@@ -35,53 +35,53 @@
 
   <!-- Stacked Language Bar -->
   <g clip-path="url(#barClip)" shape-rendering="crispEdges">
-    <rect x="24.0" y="104" width="337.6" height="18" fill="#F1E05A" />
-    <rect x="361.6" y="104" width="191.8" height="18" fill="#4F5D95" />
-    <rect x="553.4" y="104" width="127.6" height="18" fill="#E34C26" />
-    <rect x="681.0" y="104" width="88.2" height="18" fill="#F7523F" />
-    <rect x="769.2" y="104" width="80.5" height="18" fill="#3178C6" />
-    <rect x="849.7" y="104" width="57.5" height="18" fill="#A91E50" />
-    <rect x="907.2" y="104" width="42.5" height="18" fill="#7C5CBF" />
-    <rect x="949.7" y="104" width="29.5" height="18" fill="#B07219" />
-    <rect x="979.2" y="104" width="6.8" height="18" fill="#6E6E73" />
+    <rect x="24.0" y="104" width="347.0" height="18" fill="#f1e05a" />
+    <rect x="371.0" y="104" width="188.9" height="18" fill="#4F5D95" />
+    <rect x="559.9" y="104" width="125.7" height="18" fill="#e34c26" />
+    <rect x="685.6" y="104" width="86.9" height="18" fill="#f7523f" />
+    <rect x="772.5" y="104" width="79.3" height="18" fill="#3178c6" />
+    <rect x="851.7" y="104" width="56.7" height="18" fill="#a91e50" />
+    <rect x="908.4" y="104" width="41.8" height="18" fill="#7C5CBF" />
+    <rect x="950.2" y="104" width="29.1" height="18" fill="#b07219" />
+    <rect x="979.3" y="104" width="6.7" height="18" fill="#6E6E73" />
   </g>
 
   <!-- Legend Column 1 -->
   <g font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="17">
-    <rect x="24" y="144" width="12" height="12" fill="#F1E05A" />
+    <rect x="24" y="144" width="12" height="12" fill="#f1e05a" />
     <text x="48" y="156" fill="#F5F5F7">JavaScript</text>
-    <text x="478" y="156" fill="#8E8E93" text-anchor="end">35.10%</text>
+    <text x="478" y="156" fill="#8E8E93" text-anchor="end">36.07%</text>
 
     <rect x="24" y="174" width="12" height="12" fill="#4F5D95" />
     <text x="48" y="186" fill="#F5F5F7">PHP</text>
-    <text x="478" y="186" fill="#8E8E93" text-anchor="end">19.94%</text>
+    <text x="478" y="186" fill="#8E8E93" text-anchor="end">19.64%</text>
 
-    <rect x="24" y="204" width="12" height="12" fill="#E34C26" />
+    <rect x="24" y="204" width="12" height="12" fill="#e34c26" />
     <text x="48" y="216" fill="#F5F5F7">HTML</text>
-    <text x="478" y="216" fill="#8E8E93" text-anchor="end">13.26%</text>
+    <text x="478" y="216" fill="#8E8E93" text-anchor="end">13.07%</text>
 
-    <rect x="24" y="234" width="12" height="12" fill="#F7523F" />
+    <rect x="24" y="234" width="12" height="12" fill="#f7523f" />
     <text x="48" y="246" fill="#F5F5F7">Blade</text>
-    <text x="478" y="246" fill="#8E8E93" text-anchor="end">9.17%</text>
+    <text x="478" y="246" fill="#8E8E93" text-anchor="end">9.03%</text>
   </g>
 
   <!-- Legend Column 2 -->
   <g font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="17">
-    <rect x="532" y="144" width="12" height="12" fill="#3178C6" />
+    <rect x="532" y="144" width="12" height="12" fill="#3178c6" />
     <text x="556" y="156" fill="#F5F5F7">TypeScript</text>
-    <text x="986" y="156" fill="#8E8E93" text-anchor="end">8.36%</text>
+    <text x="986" y="156" fill="#8E8E93" text-anchor="end">8.24%</text>
 
-    <rect x="532" y="174" width="12" height="12" fill="#A91E50" />
+    <rect x="532" y="174" width="12" height="12" fill="#a91e50" />
     <text x="556" y="186" fill="#F5F5F7">EJS</text>
-    <text x="986" y="186" fill="#8E8E93" text-anchor="end">5.98%</text>
+    <text x="986" y="186" fill="#8E8E93" text-anchor="end">5.89%</text>
 
     <rect x="532" y="204" width="12" height="12" fill="#7C5CBF" />
     <text x="556" y="216" fill="#F5F5F7">CSS</text>
-    <text x="986" y="216" fill="#8E8E93" text-anchor="end">4.41%</text>
+    <text x="986" y="216" fill="#8E8E93" text-anchor="end">4.35%</text>
 
-    <rect x="532" y="234" width="12" height="12" fill="#B07219" />
+    <rect x="532" y="234" width="12" height="12" fill="#b07219" />
     <text x="556" y="246" fill="#F5F5F7">Java</text>
-    <text x="986" y="246" fill="#8E8E93" text-anchor="end">3.07%</text>
+    <text x="986" y="246" fill="#8E8E93" text-anchor="end">3.02%</text>
   </g>
 
   <!-- Prompt Bottom -->
