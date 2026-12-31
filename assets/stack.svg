@@ -39,7 +39,7 @@
   <!-- Hero Current Streak (line-by-line) -->
   <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.9s" fill="freeze" />
-    1
+    2
   </text>
   <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.05s" fill="freeze" />
@@ -54,7 +54,7 @@
   <!-- Current Date -->
   <text x="163" y="242" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" text-anchor="middle" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.35s" fill="freeze" />
-    Dec 31, 2026
+    Jan 1, 2027
   </text>
 
   <!-- Prompt Bottom -->

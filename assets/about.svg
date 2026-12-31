@@ -38,7 +38,7 @@
   <!-- Hero Total Contributions (line-by-line) -->
   <text x="163" y="156" fill="#FEDC00" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="48" font-weight="bold" text-anchor="middle" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.8s" fill="freeze" />
-    1,285
+    1,286
   </text>
   <text x="163" y="188" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" text-anchor="middle" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="0.95s" fill="freeze" />
