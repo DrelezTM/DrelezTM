@@ -43,7 +43,7 @@
   <!-- Summary right-aligned -->
   <text x="986" y="82" fill="#8E8E93" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="14" text-anchor="end" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.1s" fill="freeze" />
-    <tspan fill="#FEDC00" font-weight="bold">833</tspan><tspan> contributions</tspan>
+    <tspan fill="#FEDC00" font-weight="bold">834</tspan><tspan> contributions</tspan>
   </text>
 
   <!-- Month Labels -->
@@ -444,7 +444,8 @@
     <rect x="973" y="162" width="13" height="13" fill="#2A2A2D" />
     <rect x="973" y="179" width="13" height="13" fill="#968400" />
     <rect x="973" y="196" width="13" height="13" fill="#5C5100" />
-    <rect x="973" y="213" width="13" height="13" fill="#2A2A2D" />
+    <rect x="973" y="213" width="13" height="13" fill="#5C5100" />
+    <rect x="973" y="230" width="13" height="13" fill="#2A2A2D" />
     </g>
   </g>
 
